@@ -1,12 +1,13 @@
-# Ноутбуки участников
+# Ноутбуки по неделям
 
-Каждый загружает свой ноутбук в соответствующий файл:
+## Неделя 1 - EDA, бейзлайн и аномалии
 
-- `01_elizaveta_target_analysis.ipynb` - Елизавета, анализ таргета.
-- `02_alexandra_data_cleaning.ipynb` - Александра, очистка данных.
-- `03_mikhail_anomaly_detection.ipynb` - Михаил, аномалии.
-- `04_alexey_feature_analysis.ipynb` - Алексей, анализ признаков.
+- [Общий бейзлайн](week_1/00_baseline.ipynb).
+- [Елизавета - анализ таргета](week_1/01_elizaveta_target_analysis.ipynb).
+- [Александра - очистка данных](week_1/02_alexandra_data_cleaning.ipynb).
+- [Михаил - бейзлайны и аномалии](week_1/03_mikhail_anomaly_detection.ipynb).
+- [Алексей - анализ признаков](week_1/04_alexey_feature_analysis.ipynb).
 
-`00_baseline.ipynb` - общий baseline.
+## Неделя 2 - работа с моделями
 
-Итоговый общий EDA пока не создаём.
+- [Общий шаблон с применёнными решениями этапа 2](week_2/00_modeling_template.ipynb).
