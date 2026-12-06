@@ -4,7 +4,6 @@
 
 **[Итоговый отчёт этапа 2 по участникам](week_1/README.md)** - EDA, обработка аномалий и командный бейзлайн.
 
-- [Общий бейзлайн](week_1/00_baseline.ipynb).
 - [Елизавета - анализ таргета](week_1/01_elizaveta_target_analysis.ipynb).
 - [Александра - очистка данных](week_1/02_alexandra_data_cleaning.ipynb).
 - [Михаил - бейзлайны и аномалии](week_1/03_mikhail_anomaly_detection.ipynb).
