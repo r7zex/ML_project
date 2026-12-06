@@ -16,5 +16,5 @@
 
 - [Общий шаблон с применёнными решениями этапа 2](week_2/00_modeling_template.ipynb).
 - [Михаил - прогнозные интервалы, Optuna и финальный тест](week_2/03_mikhail_prediction_intervals.ipynb).
-- [Елизавета - обновление точечного прогноза на 30, 60 и 180 минутах](week_2/02_elizaveta_forecast_update.ipynb).
+- [Елизавета - обновление точечного прогноза на 30, 60 и 180 минутах](week_2/01_elizaveta_forecast_update.ipynb).
 - [Александра - классификатор нулевого прироста и регрессия](week_2/02_Shasya_notebook.ipynb).
