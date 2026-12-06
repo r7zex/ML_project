@@ -1,8 +1,6 @@
 # Data
-data/raw/*.csv
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+/data/
+SendGuard900K.csv
 
 # Python
 __pycache__/

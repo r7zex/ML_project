@@ -64,7 +64,7 @@ python download_data.py
 jupyter lab
 ```
 
-Команда `python download_data.py` сохраняет исходный CSV в `data/raw/`. Исходный файл скачивается из Zenodo. [Инструкция по данным](data/README.md).
+Команда `python download_data.py` скачивает исходный CSV из Zenodo, создаёт локальную папку `data/raw/` и проверяет MD5 скачанного файла. Если CSV уже скачан, положите `SendGuard900K.csv` рядом с ноутбуком или укажите путь к нему в переменной среды `SENDGUARD_CSV`.
 
 ### Запуск шаблона второй недели
 
