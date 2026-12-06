@@ -9,6 +9,7 @@
 | **Михаил Афанасьев** | [Прогнозные интервалы, Optuna и финальный тест](notebooks/week_2/03_mikhail_prediction_intervals.ipynb) | [Михаил Афанасьев](notebooks/week_2/README.md#михаил-афанасьев) |
 | **Елизавета Засухина** | [Обновление точечного прогноза](notebooks/week_2/01_elizaveta_forecast_update.ipynb) | [Елизавета Засухина](notebooks/week_2/README.md#елизавета-засухина) |
 | **Александра Шуйгина** | [Классификатор нулевого прироста](notebooks/week_2/02_Shasya_notebook.ipynb) | [Александра Шуйгина](notebooks/week_2/README.md#александра-шуйгина) |
+| **Алексей Шеманов** | [Сравнение моделей и наборов признаков](notebooks/week_2/04_alexey_model_comparison.ipynb) | [Алексей Шеманов](notebooks/week_2/README.md#алексей-шеманов) |
 
 [Общий шаблон для моделирования](notebooks/week_2/00_modeling_template.ipynb) воспроизводит подготовку данных и выбранный бейзлайн этапа 2.
 

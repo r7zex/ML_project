@@ -17,3 +17,4 @@
 - [Михаил - прогнозные интервалы, Optuna и финальный тест](week_2/03_mikhail_prediction_intervals.ipynb).
 - [Елизавета - обновление точечного прогноза на 30, 60 и 180 минутах](week_2/01_elizaveta_forecast_update.ipynb).
 - [Александра - классификатор нулевого прироста и регрессия](week_2/02_Shasya_notebook.ipynb).
+- [Алексей - сравнение моделей, наборов признаков и времени работы](week_2/04_alexey_model_comparison.ipynb).
