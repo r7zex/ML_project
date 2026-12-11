@@ -2,7 +2,12 @@
 
 ## Этап 4 - интерпретация и итоговая оценка
 
-[Общий стартовый ноутбук](notebooks/week_3/00_interpretation_template.ipynb) воспроизводит модели, выбранные по валидации в совместном эксперименте этапа 3. После запуска доступны данные, обученные модели, тестовые прогнозы и границы интервалов на 30-й, 60-й и 180-й минутах.
+[Общий стартовый ноутбук](notebooks/week_3/00_interpretation_template.ipynb) воспроизводит модели, выбранные на этапе 3. [Отчёт по интерпретации и тестовым результатам](notebooks/week_3/README.md) содержит методику, метрики и ссылки на ноутбуки участников.
+
+| Участник | Ноутбук | Раздел отчёта |
+| --- | --- | --- |
+| **Михаил Афанасьев** | [Прогнозные интервалы и SHAP для риска промаха](notebooks/week_3/03_mikhail_final_interval_analysis.ipynb) | [Михаил Афанасьев](notebooks/week_3/README.md#михаил-афанасьев) |
+| **Александра Шуйгина** | [Сравнение LightGBM и Хьюбера через LIME](notebooks/week_3/OwO_Shasyas_Notebook.ipynb) | [Александра Шуйгина](notebooks/week_3/README.md#александра-шуйгина) |
 
 ## Этап 3 - где искать ноутбуки и отчёт
 
@@ -62,6 +67,7 @@ target = campaign_unique_clicks_count_1440 - campaign_unique_clicks_count_30
 
 - [Неделя 1](notebooks/week_1) - EDA, аномалии и точечный бейзлайн.
 - [Неделя 2](notebooks/week_2) - [общий шаблон для моделирования](notebooks/week_2/00_modeling_template.ipynb).
+- [Неделя 3](notebooks/week_3/README.md) - анализ интервалов, SHAP и LIME.
 
 ## Запуск
 
