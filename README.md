@@ -7,6 +7,7 @@
 | Участник | Ноутбук | Раздел отчёта |
 | --- | --- | --- |
 | **Михаил Афанасьев** | [Прогнозные интервалы и SHAP для риска промаха](notebooks/week_3/03_mikhail_final_interval_analysis.ipynb) | [Михаил Афанасьев](notebooks/week_3/README.md#михаил-афанасьев) |
+| **Елизавета Засухина** | [SHAP основного LightGBM на 30-й и 180-й минутах](notebooks/week_3/03_Lizas_final_interval_analysis%20%281%29.ipynb) | [Елизавета Засухина](notebooks/week_3/README.md#елизавета-засухина) |
 | **Александра Шуйгина** | [Сравнение LightGBM и Хьюбера через LIME](notebooks/week_3/OwO_Shasyas_Notebook.ipynb) | [Александра Шуйгина](notebooks/week_3/README.md#александра-шуйгина) |
 
 ## Этап 3 - где искать ноутбуки и отчёт

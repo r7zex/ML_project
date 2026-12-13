@@ -5,3 +5,4 @@
 - [Этап 2 — исследование данных и бейзлайн](../notebooks/week_1/README.md).
 - [Этап 3 — сравнение моделей](../notebooks/week_2/README.md).
 - [Этап 4 — интерпретация и результаты на тесте](../notebooks/week_3/README.md).
+  - [Елизавета Засухина - SHAP-анализ итогового LightGBM](../notebooks/week_3/README.md#елизавета-засухина).

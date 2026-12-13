@@ -26,4 +26,5 @@
 
 - [Общий шаблон с выбранными моделями и интервалами](week_3/00_interpretation_template.ipynb).
 - [Михаил - прогнозные интервалы и SHAP модели риска промаха](week_3/03_mikhail_final_interval_analysis.ipynb).
+- [Елизавета - SHAP основного LightGBM на 30-й и 180-й минутах](week_3/03_Lizas_final_interval_analysis%20%281%29.ipynb).
 - [Александра - сравнение LightGBM и Хьюбера через LIME](week_3/OwO_Shasyas_Notebook.ipynb).
