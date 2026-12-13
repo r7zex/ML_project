@@ -28,3 +28,4 @@
 - [Михаил - прогнозные интервалы и SHAP модели риска промаха](week_3/03_mikhail_final_interval_analysis.ipynb).
 - [Елизавета - SHAP основного LightGBM на 30-й и 180-й минутах](week_3/03_Lizas_final_interval_analysis%20%281%29.ipynb).
 - [Александра - сравнение LightGBM и Хьюбера через LIME](week_3/OwO_Shasyas_Notebook.ipynb).
+- [Алексей - запасной прогноз при задержке счётчиков на 30-й минуте](week_3/04_alexey_counter_delay.ipynb).

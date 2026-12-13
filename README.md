@@ -9,6 +9,7 @@
 | **Михаил Афанасьев** | [Прогнозные интервалы и SHAP для риска промаха](notebooks/week_3/03_mikhail_final_interval_analysis.ipynb) | [Михаил Афанасьев](notebooks/week_3/README.md#михаил-афанасьев) |
 | **Елизавета Засухина** | [SHAP основного LightGBM на 30-й и 180-й минутах](notebooks/week_3/03_Lizas_final_interval_analysis%20%281%29.ipynb) | [Елизавета Засухина](notebooks/week_3/README.md#елизавета-засухина) |
 | **Александра Шуйгина** | [Сравнение LightGBM и Хьюбера через LIME](notebooks/week_3/OwO_Shasyas_Notebook.ipynb) | [Александра Шуйгина](notebooks/week_3/README.md#александра-шуйгина) |
+| **Алексей Шеманов** | [Прогноз при задержке счётчиков](notebooks/week_3/04_alexey_counter_delay.ipynb) | [Алексей Шеманов](notebooks/week_3/README.md#алексей-шеманов) |
 
 ## Этап 3 - где искать ноутбуки и отчёт
 
@@ -68,7 +69,7 @@ target = campaign_unique_clicks_count_1440 - campaign_unique_clicks_count_30
 
 - [Неделя 1](notebooks/week_1) - EDA, аномалии и точечный бейзлайн.
 - [Неделя 2](notebooks/week_2) - [общий шаблон для моделирования](notebooks/week_2/00_modeling_template.ipynb).
-- [Неделя 3](notebooks/week_3/README.md) - анализ интервалов, SHAP и LIME.
+- [Неделя 3](notebooks/week_3/README.md) - анализ интервалов, SHAP, LIME и прогноз при задержке счётчиков.
 
 ## Запуск
 
